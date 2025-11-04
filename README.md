@@ -1,6 +1,6 @@
 # Character-Based N-Gram Language Model
 
-## CS5100 Homework 1 - Build Your Character-Based Language Model
+## Build Your Character-Based Language Model
 
 **Course:** CS 5100  
 **Date:** 09/16/2025  
